@@ -1,4 +1,8 @@
-"""Quick Fix, Three Days Later — one status line from a cheerful agent."""
+"""Quick Fix, Three Days Later — one status line from a cheerful agent.
+
+The joke: undented corporate cheer reporting a five-minute fix that became
+a three-day rewrite, with the bug itself promoted rather than fixed.
+"""
 import os
 
 LINE = (
